@@ -1,0 +1,4 @@
+{
+    "best_model": "Logistic Regression",
+    "selection_metric": "ROC-AUC"
+}
